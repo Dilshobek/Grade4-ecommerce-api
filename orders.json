@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "customer_name": "John Smith",
+    "items": [
+      {
+        "product_id": 1,
+        "quantity": 1
+      },
+      {
+        "product_id": 2,
+        "quantity": 2
+      }
+    ],
+    "total_price": 2660.0
+  }
+]
